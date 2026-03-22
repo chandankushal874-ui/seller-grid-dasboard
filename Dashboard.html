@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Review Intelligence Dashboard</title>
+<style>
+body { font-family: Arial; background:#0f172a; color:#e5e7eb; margin:0; }
+.container { padding:20px; }
+.card { background:#1e293b; padding:15px; border-radius:10px; margin-bottom:15px; }
+.grid { display:grid; grid-template-columns: repeat(4,1fr); gap:15px; }
+.bad { color:#ef4444; }
+.good { color:#22c55e; }
+.warn { color:#facc15; }
+button { padding:6px 10px; margin:5px; border:none; border-radius:5px; cursor:pointer; }
+button:hover { opacity:0.8; }
+.alert { background:#7f1d1d; padding:10px; border-radius:8px; margin-bottom:15px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h2>AI Review Intelligence Dashboard</h2>
+
+<div class="alert">
+🚨 HIGH VIRAL RISK: "Worst product ever, scam!" | Risk Score: 92%
+</div>
+
+<div class="grid">
+<div class="card">⭐ Rating: 3.8 <span class="bad">↓0.3</span></div>
+<div class="card">😡 Negative: 32% <span class="bad">↑8%</span></div>
+<div class="card">📦 Returns: 18% <span class="bad">↑5%</span></div>
+<div class="card">💰 Loss: ₹2.45L</div>
+</div>
+
+<div class="card">
+<h3>Live Review Feed</h3>
+<p><b>User:</b> Rahul K | ⭐⭐</p>
+<p>"Stitching came off in 2 days"</p>
+<p><b>AI:</b> Quality Issue | High Severity</p>
+
+<h4>AI Actions</h4>
+<ul>
+<li>Refund → Why: 82% similar cases needed refund</li>
+<li>Flag Batch B12 → Why: 78% complaints from this batch</li>
+</ul>
+
+<button>Approve</button>
+<button>Escalate</button>
+</div>
+
+<div class="card">
+<h3>Emotion Summary (Last 30 Days)</h3>
+<p>
+Customers feel frustrated due to quality and delivery issues. Trust is declining due to mismatch between expectations and product reality. However, some users still value affordability.
+</p>
+</div>
+
+<div class="card">
+<h3>Predictive Alert</h3>
+<p class="warn">⚠ Fabric complaints likely to rise in 5 days (82% confidence)</p>
+</div>
+
+<div class="card">
+<h3>Fake Review Detection</h3>
+<p>42 suspicious reviews detected (burst pattern)</p>
+</div>
+
+<div class="card">
+<h3>Revenue Impact</h3>
+<ul>
+<li>Quality: ₹1.2L</li>
+<li>Returns: ₹80K</li>
+<li>Delivery: ₹45K</li>
+</ul>
+</div>
+
+</div>
+</body>
+</html>
